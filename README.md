@@ -1,50 +1,32 @@
-# Vitor Fantinel
+<p align="right"><a href="README.en.md">English version</a></p>
 
-### Desenvolvedor Full-stack | Arquitetura de Software | Co-fundador da Synduo
+<picture><source media="(max-width: 600px)" srcset="assets/pt/hero-mobile.svg"><img src="assets/pt/hero.svg" width="100%" alt="Vitor Fantinel, backend e arquitetura de sistemas SaaS. Animação do caminho de uma requisição no Fideliza: cada empresa só lê as próprias linhas do banco."></picture>
 
-Transformo necessidades de negócio em soluções digitais: entendo o problema, organizo requisitos, desenho a arquitetura e desenvolvo aplicações web e APIs. Também preparo ambientes e servidores, considerando segurança desde o início.
+Projeto e desenvolvo APIs e plataformas SaaS, do modelo de dados ao servidor em produção. Cuido do que mantém um sistema confiável: isolamento entre empresas, transações consistentes, testes e deploy automatizado. Sou cofundador da Synduo.
 
-Atuo com desenvolvimento apoiado por IA em diferentes etapas do ciclo de software, mantendo foco em revisão, qualidade e segurança.
+<a href="https://www.linkedin.com/in/vitor-fantinel/"><img src="assets/pt/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="https://synduo.com.br"><img src="assets/pt/btn-synduo.svg" height="40" alt="Synduo"></a>
 
-## Projetos em destaque
+## Projetos
 
-### [Fideliza — plataforma de fidelidade](https://github.com/VitorFantinel7/fideliza-showcase)
-SaaS multiempresa para programas de pontos e cartões de fidelidade. A vitrine documenta isolamento de tenants com PostgreSQL RLS, ledger de operações, testes, CI e infraestrutura de produção. O código-fonte do produto é privado.
+<a href="https://github.com/VitorFantinel7/fideliza-showcase"><picture><source media="(max-width: 600px)" srcset="assets/pt/fideliza-mobile.svg"><img src="assets/pt/fideliza.svg" width="100%" alt="Fideliza: cartão fidelidade digital para pequenos negócios, com isolamento entre empresas garantido pelo banco"></picture></a>
 
-**Stack:** TypeScript, Node.js, Fastify, PostgreSQL, Prisma, Next.js, React, Redis, Docker.
+[Arquitetura e telas](https://github.com/VitorFantinel7/fideliza-showcase) · [Abrir demonstração](https://fideliza-demo.duoestrategia.com.br)
 
-### [SaaS Agency — gestão para agências](https://github.com/VitorFantinel7/saas-agency-showcase)
-Plataforma multiempresa para gestão de clientes, projetos, tarefas, contratos e financeiro. A vitrine apresenta arquitetura, permissões, isolamento de tenants, hardening e demonstração com dados fictícios. O código-fonte do produto é privado.
+<a href="https://github.com/VitorFantinel7/saas-agency-showcase"><picture><source media="(max-width: 600px)" srcset="assets/pt/saas-agency-mobile.svg"><img src="assets/pt/saas-agency.svg" width="100%" alt="SaaS Agency: gestão de clientes, contratos, projetos, tarefas e financeiro para agências"></picture></a>
 
-**Stack:** Node.js, Express, PostgreSQL, React, Vite, JWT, Zod, Nginx.
+[Arquitetura e telas](https://github.com/VitorFantinel7/saas-agency-showcase) · [Abrir demonstração](https://agency-demo.duoestrategia.com.br)
 
-### [PicPay Simplificado — desafio técnico](https://github.com/VitorFantinel7/Desafio-PicPay)
-API REST de transferências com validação de regras de negócio, transações, autorização externa e notificações assíncronas.
+<a href="https://github.com/VitorFantinel7/Desafio-PicPay"><picture><source media="(max-width: 600px)" srcset="assets/pt/picpay-mobile.svg"><img src="assets/pt/picpay.svg" width="100%" alt="PicPay Simplificado: API de transferências feita como desafio técnico"></picture></a>
 
-**Stack:** Node.js, Express, Prisma, PostgreSQL, Docker, Jest.
+[Ler o código](https://github.com/VitorFantinel7/Desafio-PicPay)
 
-## Competências
+O código do Fideliza e do SaaS Agency é privado. As vitrines mostram a arquitetura e as telas.
 
-- Arquitetura e desenvolvimento de aplicações web full-stack
-- APIs REST, integrações e automações
-- Modelagem de dados e PostgreSQL
-- Autenticação, autorização e isolamento multiempresa
-- Implantação e operação de aplicações em servidores Linux
-- Uso de IA como apoio ao desenvolvimento de software
+## Tecnologias
 
-## Contato
+<picture><source media="(max-width: 600px)" srcset="assets/pt/stack-mobile.svg"><img src="assets/pt/stack.svg" width="100%" alt="API: Node.js, TypeScript, Fastify e Express. Dados: PostgreSQL, Prisma e Redis. Interface: React, Next.js e Vite. Operação: Docker, Nginx, GitHub Actions e Linux."></picture>
 
-- [LinkedIn](https://www.linkedin.com/in/vitor-fantinel/)
-- [Synduo](https://synduor.com.br)
+## Números
 
----
-
-### English
-
-Full-stack developer and software architect. I turn business needs into digital products by clarifying requirements, designing software architecture, building web applications and APIs, and preparing secure server environments. I use AI-assisted development with a focus on review, quality, and security.
-
-- [Fideliza — loyalty platform showcase](https://github.com/VitorFantinel7/fideliza-showcase)
-- [SaaS Agency — agency management showcase](https://github.com/VitorFantinel7/saas-agency-showcase)
-- [PicPay Simplificado — technical challenge](https://github.com/VitorFantinel7/Desafio-PicPay)
-- [LinkedIn](https://www.linkedin.com/in/vitor-fantinel/)
-
+<picture><source media="(max-width: 600px)" srcset="assets/pt/numeros-mobile.svg"><img src="assets/pt/numeros.svg" width="100%" alt="Linguagens dos projetos em destaque, com TypeScript à frente, e commits por mês nos últimos 12 meses, incluindo repositórios privados."></picture>
